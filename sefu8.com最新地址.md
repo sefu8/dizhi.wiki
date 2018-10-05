@@ -1,1 +1,11 @@
-Welcome to the dizhi wiki!
+# sefu8最新地址发布页
+![](http://www.sefu8.cn/favicon.ico)[sefu8.cn](sefu8.cn)
+![](http://www.sefu8.net/favicon.ico)[sefu8.net](sefu8.net)
+![](https://www.sesefu8.com/favicon.ico)[sesefu8.com](sesefu8.com)
+### 以上为最新地址，如果能看到域名前的图片，则表示可访问。
+色福吧永久地址![](http://www.sefu8.com/favicon.ico)www.sefu8.com（需翻墙）
+
+请收藏本页面用于访问色福吧最新地址
+也可以给发送任意内容到sefu8dizhi@gmail.com获取最新地址
+
+强烈建议大家按Ctrl+D收藏本页！及时找到回家的路！
