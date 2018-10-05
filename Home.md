@@ -1,8 +1,8 @@
 # sefu8最新地址发布页
-![](http://www.sefu8.cn/favicon.ico)[http://www.sefu8.cn](http://www.sefu8.cn)
-![](http://www.sefu8.net/favicon.ico)[http://www.sefu8.net](http://www.sefu8.net)
-![](https://www.sesefu8.com/favicon.ico)[https://www.sesefu8.com](https://www.sesefu8.com)
-## 以上为最新地址，如果能看到域名前的图片，则表示可访问。
+![http://www.sefu8.cn](http://www.sefu8.cn)
+![http://www.sefu8.net](http://www.sefu8.net)
+![https://www.sesefu8.com](https://www.sesefu8.com)
+## 以上为最新地址，可直接访问。
 色福吧永久地址![](http://www.sefu8.com/favicon.ico)[http://www.sefu8.com](http://www.sefu8.com)（需翻墙）
 
 ***
