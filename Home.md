@@ -3,7 +3,7 @@
 
 [http://www.sefu8.net](http://www.sefu8.net)
 
-[http://www.sesefu8.com](http://www.sesefu8.com)
+[http://www.sefu8c.com](http://www.sefu8c.com)
 
 ## 以上为最新地址，可直接访问。
 色福吧永久地址![](http://www.sefu8.com/favicon.ico)[http://www.sefu8.com](http://www.sefu8.com)（需翻墙）
