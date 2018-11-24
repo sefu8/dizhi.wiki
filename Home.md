@@ -1,5 +1,4 @@
 # sefu8最新地址发布页
-[http://www.sefu8.cn](http://www.sefu8.cn)
 
 [http://www.sefu8.net](http://www.sefu8.net)
 
