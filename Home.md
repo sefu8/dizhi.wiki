@@ -2,8 +2,6 @@
 
 [https://www.sefu8.net](https://www.sefu8.net)
 
-[https://www.sefu8a.com](https://www.sefu8a.com)
-
 [https://www.sefu8b.com](https://www.sefu8b.com)
 
 [https://www.sefu8c.com](https://www.sefu8c.com)
