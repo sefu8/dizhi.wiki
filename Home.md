@@ -1,7 +1,5 @@
 # sefu8最新地址发布页
 
-[https://www.sefu8.net](https://www.sefu8.net)
-
 [https://www.sefu8b.com](https://www.sefu8b.com)
 
 [https://www.sefu8c.com](https://www.sefu8c.com)
