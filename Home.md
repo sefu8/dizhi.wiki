@@ -4,10 +4,6 @@
 
 [https://www.sefu8n.com](https://www.sefu8n.com)
 
-[https://www.sefu8q.com](https://www.sefu8q.com)
-
-[https://www.sefu8s.com](https://www.sefu8s.com)
-
 
 
 
