@@ -8,7 +8,9 @@
 色福吧永久地址!![](http://www.sefu8.com/favicon.ico)[http://www.sefu8.com](http://www.sefu8.com)（需翻墙）
 
 ***
-
+色福吧小飞机频道：
+https://t.me/sefu8
+我们将不定期更新视频哦
 请收藏本页面用于访问色福吧最新地址
 也可以发送任意内容到sefu8dizhi@gmail.com获取最新地址
 或者查看QQ（913950338）资料获取最新地址
