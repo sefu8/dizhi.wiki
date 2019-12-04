@@ -1,5 +1,4 @@
 #sefu8**最新国内地址发布页**
-##2019/12/4更新
 [https://www.sefu8t.com](https://www.sefu8t.com)
 
 
