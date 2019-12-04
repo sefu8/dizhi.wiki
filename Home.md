@@ -5,12 +5,12 @@
 
 
 
-## 以上为最新国内地址，可直接访问。
+以上为最新国内地址，可直接访问。
 
 
 ## 色福吧国外地区访问
 
-色福吧永久地址!![](http://www.sefu8.com/favicon.ico)[http://www.sefu8.com](http://www.sefu8.com)（需翻墙）
+色福吧永久地址!![](https://www.sefu8.com/favicon.ico)[https://www.sefu8.com](https://www.sefu8.com)（需翻墙）
 
 ## 色福吧小飞机频道
 
