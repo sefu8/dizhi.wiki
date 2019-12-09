@@ -12,7 +12,7 @@
 
 色福吧永久地址!![](https://www.sefu8.com/favicon.ico)[https://www.sefu8.com](https://www.sefu8.com)（需翻墙）
 ## 色福吧广告招商
-[https://t.me/sefuba](https://t.me/sefuba)
+[@sefuba](https://t.me/sefuba)
 
 
 ## 色福吧小飞机频道
