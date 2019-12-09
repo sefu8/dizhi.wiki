@@ -11,9 +11,11 @@
 ## 色福吧国外地区访问
 
 色福吧永久地址!![](https://www.sefu8.com/favicon.ico)[https://www.sefu8.com](https://www.sefu8.com)（需翻墙）
+## 色福吧广告招商
+[https://t.me/sefuba](https://t.me/sefuba)
+
 
 ## 色福吧小飞机频道
-广告招商  有需要的可以联系我纸飞机 [https://t.me/sefuba]（@sefuba）
 [https://t.me/sefu8](https://t.me/sefu8)
 
 ## 邮件获取最新地址：
